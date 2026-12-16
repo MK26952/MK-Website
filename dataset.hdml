@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Dataset App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>My Dataset APP</h1>
+    <p>Interactive data app built with Code.org App Lab</p>
+  </header>
+  <main class="app-container">
+    <div class="phone-frame">
+<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/5d72e1d5-dc94-4425-8cec-4cb575f3dfc3/embed"></iframe>
+    <section class="app-info">
+      <h2>About the Dataset</h2>
+      <p>Explain what data your app uses, how to filter or search it, and what patterns users can discover.</p>
+    </section>
+  </main>
